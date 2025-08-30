@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+build/
+
+# Env
+.env
+*.env
+
+# Docker
+volumes/
+*.log
+
+# IDE/Editor
+.vscode/
